@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Advanced Stopwatch</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="stopwatch-container">
+    <h1 class="title">KBX <br>Stopwatch</h1>
+
+    
+
+    <div class="time-display" id="timeDisplay">00:00:00</div>
+    
+    <!-- Stopwatch Controls -->
+    <div class="controls">
+      <button id="startStop" onclick="startStop()">Start</button>
+      <button id="reset" onclick="reset()">Reset</button>
+      <button id="lap" onclick="recordLap()">Lap</button>
+      <button id="clearLaps" onclick="clearLaps()">Clear Laps</button>
+    </div>
+
+    <!-- Countdown Timer Controls -->
+    <div class="countdown-container">
+      <input type="number" id="countdownInput" placeholder="Minutes" />
+      <button id="setCountdown" onclick="setCountdown()">Set Countdown</button>
+    </div>
+    
+    <div class="analog-clock">
+        <div class="clock-face">
+          <div class="hand hour" id="hourHand"></div>
+          <div class="hand minute" id="minuteHand"></div>
+          <div class="hand second" id="secondHand"></div>
+        </div>
+      </div>
+      
+      
+    <!-- Lap Times -->
+    <div class="laps">
+      <ul id="lapList"></ul>
+    </div>
+
+    <!-- Dark Mode Toggle -->
+    <div class="dark-mode-toggle">
+      <label for="darkMode">Dark Mode</label>
+      <input type="checkbox" id="darkMode" onchange="toggleDarkMode()">
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

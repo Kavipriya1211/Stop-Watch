@@ -1,0 +1,175 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Arial', sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background-color: #ECF0F1;
+  transition: background-color 0.3s;
+}
+
+.stopwatch-container {
+  background-color: #34495E;
+  border-radius: 15px;
+  padding: 20px;
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+  color: #fff;
+  width: 350px;
+  transition: background-color 0.3s;
+}
+
+.title {
+  font-size: 28px;
+  font-weight: bold;
+  margin-bottom: 20px;
+  color: #1ABC9C;
+  letter-spacing: 1px;
+}
+
+
+.time-display {
+  font-size: 60px;
+  font-weight: bold;
+  margin-bottom: 20px;
+  transition: color 0.3s;
+}
+
+.controls, .countdown-container {
+  margin-bottom: 20px;
+}
+
+button {
+  background-color: #1ABC9C;
+  border: none;
+  padding: 10px 20px;
+  margin: 5px;
+  border-radius: 5px;
+  color: #fff;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.3s, transform 0.3s;
+}
+
+button:hover {
+  background-color: #16A085;
+  transform: scale(1.1);
+}
+
+button:active {
+  transform: scale(0.95);
+}
+
+input {
+  padding: 10px;
+  border-radius: 5px;
+  font-size: 16px;
+  border: 1px solid #BDC3C7;
+  margin: 5px;
+}
+
+.laps {
+  margin-top: 20px;
+  text-align: left;
+  height: 150px;
+  overflow-y: auto;
+  padding-right: 10px;
+}
+
+.laps ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+.laps li {
+  background-color: #1ABC9C;
+  padding: 10px;
+  margin: 5px 0;
+  border-radius: 5px;
+  transition: background-color 0.3s;
+}
+
+.laps li:hover {
+  background-color: #16A085;
+}
+
+.dark-mode-toggle {
+  margin-top: 20px;
+}
+
+.dark-mode-toggle input {
+  margin-left: 10px;
+}
+
+/* Dark Mode Styles */
+body.dark-mode {
+  background-color: #2C3E50;
+}
+
+.stopwatch-container.dark-mode {
+  background-color: #34495E;
+}
+
+.time-display.dark-mode {
+  color: #BDC3C7;
+}
+
+button.dark-mode {
+  background-color: #16A085;
+}
+
+button.dark-mode:hover {
+  background-color: #1ABC9C;
+}
+
+.analog-clock {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 20px auto;
+}
+
+.clock-face {
+  position: relative;
+  width: 120px;
+  height: 120px;
+  border: 4px solid #1ABC9C;
+  border-radius: 50%;
+  background: #2c3e50;
+}
+
+.hand {
+  position: absolute;
+  bottom: 50%;
+  left: 50%;
+  transform-origin: bottom;
+  transform: translateX(-50%) rotate(90deg);
+  border-radius: 2px;
+}
+
+.hand.hour {
+  width: 6px;
+  height: 30px;
+  background-color: #ecf0f1;
+}
+
+.hand.minute {
+  width: 4px;
+  height: 40px;
+  background-color: #1abc9c;
+}
+
+.hand.second {
+  width: 2px;
+  height: 50px;
+  background-color: red;
+}
+
+
+
